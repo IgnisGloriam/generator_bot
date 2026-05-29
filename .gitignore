@@ -1,0 +1,6 @@
+.env
+
+__pycache__/
+*.pyc
+
+llm_service/models/*.gguf
